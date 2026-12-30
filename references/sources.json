@@ -10,5 +10,17 @@
  {
   "title": "Quantum Computation and Quantum Information",
   "url": "https://assets.cambridge.org/97811070/02173/toc/9781107002173_toc.pdf"
+ },
+ {
+  "title": "The Theory of Quantum Information",
+  "url": "https://cs.uwaterloo.ca/~watrous/TQI/"
+ },
+ {
+  "title": "Robustness of optimal probabilistic storage and retrieval of unitary channels to noise",
+  "url": "https://arxiv.org/abs/2211.07079"
+ },
+ {
+  "title": "Retrieving a late choice of two phases after loss",
+  "url": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/33eee5a9be13a48ff646ea92fe2158effec2da88/science/three-level-filter.md"
  }
 ]
